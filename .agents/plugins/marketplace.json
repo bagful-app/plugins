@@ -8,7 +8,7 @@
       "name": "bagful",
       "source": {
         "source": "local",
-        "path": "./plugins/bagful"
+        "path": "./openai/bagful"
       },
       "policy": {
         "installation": "AVAILABLE",
