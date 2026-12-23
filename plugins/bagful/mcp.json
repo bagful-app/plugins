@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "bagful": {
+      "type": "streamable-http",
+      "url": "https://api.bagful.app/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://api.bagful.app/auth/oauth2/authorize",
+            "tokenUrl": "https://api.bagful.app/auth/oauth2/token",
+            "client": {
+              "mode": "cimd"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "bagful",
+  "interface": {
+    "displayName": "Bagful"
+  },
+  "plugins": [
+    {
+      "name": "bagful",
+      "source": {
+        "source": "local",
+        "path": "./plugins/bagful"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

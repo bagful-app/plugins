@@ -1,0 +1,38 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "bagful",
+  "version": "1.0.0",
+  "description": "Bagful is a shared shopping list: fill it and shop it together, on your phone or on the web. Connect Bagful to your AI assistant, and it can read your lists and add, update, check off and remove items for you.",
+  "author": {
+    "name": "Bagful",
+    "url": "https://bagful.app"
+  },
+  "homepage": "https://bagful.app",
+  "license": "Apache-2.0",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Bagful",
+        "shortDescription": "Your shared shopping list, filled and read by your AI assistant",
+        "longDescription": "Bagful is a shared shopping list: fill it and shop it together, on your phone or on the web. Connect Bagful to your AI assistant, and it can read your lists and add, update, check off and remove items for you.",
+        "developerName": "Bagful",
+        "category": "Productivity",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://bagful.app",
+        "supportURL": "https://bagful.app/contact",
+        "privacyPolicyURL": "https://bagful.app/privacy",
+        "termsOfServiceURL": "https://bagful.app/terms",
+        "defaultPrompt": [
+          "What is on my shopping list?",
+          "Add milk, eggs and bread to my shopping list."
+        ],
+        "brandColor": "#E5EF5A",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}

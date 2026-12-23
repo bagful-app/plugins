@@ -1,0 +1,17 @@
+{
+  "name": "bagful",
+  "displayName": "Bagful",
+  "version": "1.0.0",
+  "description": "Bagful is a shared shopping list: fill it and shop it together, on your phone or on the web. Connect Bagful to your AI assistant, and it can read your lists and add, update, check off and remove items for you.",
+  "author": {
+    "name": "Bagful",
+    "url": "https://bagful.app"
+  },
+  "homepage": "https://bagful.app",
+  "license": "Apache-2.0",
+  "icon": "assets/icon.png",
+  "documentationUrl": "https://bagful.app/connect-ai",
+  "supportUrl": "https://bagful.app/contact",
+  "privacyPolicyUrl": "https://bagful.app/privacy",
+  "termsOfServiceUrl": "https://bagful.app/terms"
+}
