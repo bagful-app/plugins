@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.3
+
+- In Claude, the server is named `bagful` again, as in 1.0.1, so that is what you choose in `/mcp`. If you allowed Bagful's tools in Claude Code with 1.0.2, it may ask you again. The server's address and what your assistant can do are unchanged.
+
 ## 1.0.2
 
 - The plugin carries keywords, so that people find it when they search a directory for a shopping or grocery list.

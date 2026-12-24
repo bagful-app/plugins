@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "bagful",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Bagful is a shared shopping list: fill it and shop it together, on your phone or on the web. Connect Bagful to your AI assistant, and it can read your lists and add, update, check off and remove items for you.",
   "author": {
     "name": "Bagful",
