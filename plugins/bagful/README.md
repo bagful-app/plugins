@@ -26,7 +26,7 @@ If you already connected Bagful by hand, as a custom connector in Claude or as a
 /plugin install bagful@bagful
 ```
 
-On Claude Code 2.1.275 or later, one line does both: `/plugin install bagful --marketplace bagful-app/plugins`. Then run `/mcp`, choose `bagful` and sign in with your Bagful account. To stay on one release, add the marketplace as `bagful-app/plugins#v1.0.1`.
+On Claude Code 2.1.275 or later, one line does both: `/plugin install bagful --marketplace bagful-app/plugins`. Then run `/mcp`, choose `Bagful` and sign in with your Bagful account. To stay on one release, add the marketplace as `bagful-app/plugins#v1.0.2`.
 
 ## claude.ai, Claude Desktop and Cowork
 

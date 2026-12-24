@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "bagful": {
+    "Bagful": {
       "type": "http",
       "url": "https://api.bagful.app/mcp"
     }
